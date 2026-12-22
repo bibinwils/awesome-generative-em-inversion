@@ -1,0 +1,9 @@
+"# Table 9: the seven CIRCUIT criteria, what to report and the minimum standard."
+Letter,Criterion,What to report,Minimum standard
+C,Consistency with data,"Re-simulated misfit of the reported model, or of every posterior sample, under the stated noise model","Chi-squared per datum (or normalised RMS) with the true solver, not a surrogate"
+I,In- and out-of-prior tests,Results on held-out models from the training scenario and from at least one unseen geological scenario,Report both; flag degradation
+R,Resolution and depth,Depth of investigation or sensitivity mask overlaid on results; metrics computed above and below it separately,No accuracy claims below the depth of investigation without independent evidence
+C,Calibration of uncertainty,Coverage of credible intervals and a proper scoring rule on held-out synthetics; comparison with a reference MCMC posterior on one low-dimensional case,Required whenever uncertainty is claimed
+U,Utility and cost,"Training simulations, training GPU hours, per-inversion wall time, forward calls per inversion, hardware",Enough to compute break-even against classical inversion
+I,Independent-solver test data,"Test data simulated with a different mesh, discretisation or code from training data, with realistic correlated noise",Avoids the inverse crime; state both codes
+T,Transfer to field data,"At least one public field dataset with independent constraints (boreholes, logs, other geophysics) and a classical inversion of the same data",Qualitative comparison alone is not sufficient when constraints exist

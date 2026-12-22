@@ -1,0 +1,13 @@
+"# Table 11: CIRCUIT applied retrospectively to ten electrical and EM studies. Y = criterion reported in substance, though not necessarily in every detail of the Section 12.2 checklist; P = partly reported (for example a field comparison without independent constraints, a comparison with MCMC without interval coverage, or inference cost without training cost); n/r = not reported in the abstract or the parts of the paper read for this survey, which does not prove absence; n/a = not applicable because no uncertainty is claimed. Scores were assigned by the author of this survey from abstracts and, where readable, full texts; they are not the original authors' assessments."
+Study,Role,C: consistency,I: out-of-prior,R: resolution,C: calibration,U: cost,I: independent solver,T: field transfer
+Hansen and Finlay 2022 [73],A,n/r,n/r,n/r,P,P,n/r,P
+Wu et al. 2023 [122],A,P,n/r,n/r,n/r,P,n/r,P
+"Zhou et al. 2026, AEM [126]",A,n/r,n/r,n/r,P,P,n/r,P
+Wu et al. 2026 [125],A,n/r,n/r,P,n/r,Y,n/r,P
+Hernandez-Mejia et al. 2026 [128],A,P,n/r,n/r,P,n/r,n/r,n/r
+Guo et al. 2026 [81],A,n/r,n/r,n/r,n/r,P,n/r,P
+"Zhou et al. 2026, CSEM [107]","P, H",n/r,n/r,n/r,n/a,n/r,n/r,P
+Kim et al. 2026 [113],H,n/r,n/r,n/r,Y,n/r,n/r,P
+Goyes-Peñafiel et al. 2025 [80],H,Y,n/r,n/r,n/a,P,n/r,P
+Chung et al. 2026 [130],S,n/r,P,n/r,P,Y,n/r,P
+"Studies reporting, Y (P)",,1 (2),0 (1),0 (1),1 (4),2 (5),0 (0),0 (9)

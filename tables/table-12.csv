@@ -1,0 +1,10 @@
+# Table 12: open problems stated as testable research questions.
+ID,Research question,Test bed,CIRCUIT criteria that decide it
+RQ1,Does a diffusion or flow-matching prior with DPS or ΠGDM guidance beat Occam inversion and a VAE prior on 2D MT or 2D ERT when test data come from a different solver?,Simulators in Table 7; benchmark of Section 10.4,"Consistency, independent solver, resolution"
+RQ2,"For 1D AEM soundings, how close are amortised invertible-network, conditional-VAE or diffusion posteriors [122], [126] to trans-dimensional MCMC in coverage and CRPS?","Danish AEM data [91], [92]; MCMC references [19]","Calibration, transfer"
+RQ3,"How fast does a generative prior degrade on a held-out geological scenario, and do a free residual field (Section 5.3) or an assembled prior [71] recover the loss?",Noddyverse scenarios [93],In- and out-of-prior
+RQ4,"How small can an EM prior bank be before a diffusion prior memorises it [118], and which nearest-neighbour statistic detects this?",Prior banks of increasing size from Section 10.1,"In- and out-of-prior, calibration"
+RQ5,Does simulating static shift and galvanic distortion during training remove the overconfidence of amortised MT posteriors on field data?,Mount St. Helens [89] and USArray [90] data,"Transfer, calibration"
+RQ6,Can a diffusion prior recover a thin CSEM resistor in held-out models where the target is inserted and removed?,"MARE2DEM [25], emg3d [24]","Resolution, in- and out-of-prior"
+RQ7,Does a joint resistivity–chargeability generator reduce cross-talk in IP inversion compared with separate inversion?,"SimPEG [22], pyGIMLi [23]","Consistency, in- and out-of-prior"
+RQ8,At what number of soundings does amortised AEM inference become cheaper than per-sounding MCMC under the cost model of Section 13.1?,Reported training and inference costs,Utility and cost

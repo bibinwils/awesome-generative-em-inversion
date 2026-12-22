@@ -1,0 +1,7 @@
+# Table 3: properties that decide the inversion role
+Family,Explicit density,Latent dimension,Sampling cost,Ease of misfit guidance,Main risk in EM inversion,Natural roles
+VAE,Lower bound only,Low (8–256 typical),One decoder pass,High: smooth latent for gradients and MCMC,Over-smooth models; prior too narrow,"P, A"
+GAN,None,Low,One generator pass,Low to medium: folded latent space,Mode collapse; poor MCMC mixing,"P, S"
+Normalizing flow,Exact,Equal to model dimension,One pass,High; exact log-density for VI,Memory in 3D; limited expressiveness per layer,"A, P (VI)"
+Diffusion / score,Implicit (ODE likelihood possible),Equal to model or latent-diffusion code,10–1000 network passes,High: posterior-score guidance,Guidance approximations; cost; prior shift,"P, A"
+Flow matching,Implicit via ODE,As diffusion,1–100 ODE steps,High,New; few geophysical tests,"P, A"

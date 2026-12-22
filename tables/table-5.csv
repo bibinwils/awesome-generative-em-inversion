@@ -1,0 +1,6 @@
+"# Table 5: the four roles compared, synthesised from Sections 5 to 8 and 13. Row numbers refer to Table 4."
+Role,Solver calls per inversion,Data fit,What the sample spread means,EM rows,Main EM risk
+"P, prior or reparameterisation",Tens to hundreds for latent optimisation; one per guided step (10–1000) for diffusion guidance,Enforced at inference,"Posterior under the learned prior, blind to structures the generator cannot produce",21 to 24 (23 and 24 per-survey flows),Prior dominates below the depth of investigation
+"A, amortised posterior","None, unless a refinement stage is added",Not guaranteed; must be checked by re-simulation,Approximate posterior that inherits the amortisation and simulation-to-field gaps,"25 to 32 (25, 27 and 32 statistics only)",Overconfidence on field noise and unseen acquisition geometries
+"S, surrogate or data engine",Some or all replaced by network passes,Only if the true solver checks the final model,None by itself,36 to 40,Surrogate error biases the posterior where the generator explores unusual models
+"H, hybrid","Comparable to Occam, plus network passes",Enforced,"Ensemble spread, where an ensemble is used",33 to 35 (primary); 21 and 36 (secondary),Coupling design; cost of the solver stage

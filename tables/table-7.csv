@@ -1,0 +1,9 @@
+# Table 7: simulators with adjoints suitable for generative inversion
+Software,Methods,Dimensions,Licence model,Ref
+SimPEG,"DC, IP, FDEM, TDEM, MT, potential fields","1D, 2D, 3D",Open source,[22]
+pyGIMLi,"DC, IP, EM, seismic refraction, joint inversion","1D, 2D, 3D",Open source,[23]
+ResIPy,"DC, IP","2D, 3D",Open source,[27]
+emg3d,CSEM and frequency-domain EM,3D,Open source,[24]
+MARE2DEM,"CSEM, MT",2.5D / 2D,Open source,[25]
+ModEM,"MT, CSEM","2D, 3D",Academic licence,[26]
+AarhusInv,"AEM, ground TEM, DC, IP",1D (laterally and spatially constrained),Freeware for non-commercial use after registration,[16]

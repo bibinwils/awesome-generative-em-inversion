@@ -1,0 +1,46 @@
+{
+ "since": "2017-01-01",
+ "until": "2026-12-22",
+ "queries": [
+  {
+   "id": "Q1",
+   "arxiv": "(all:resistivity OR all:\"electrical resistivity tomography\" OR all:geoelectrical) AND all:inversion AND (all:generative OR all:\"variational autoencoder\" OR all:GAN OR all:diffusion OR all:\"normalizing flow\")",
+   "openalex": "electrical resistivity tomography inversion generative model variational autoencoder diffusion"
+  },
+  {
+   "id": "Q2",
+   "arxiv": "all:magnetotelluric AND all:inversion AND (all:\"deep learning\" OR all:\"neural network\" OR all:generative OR all:\"normalizing flow\" OR all:diffusion)",
+   "openalex": "magnetotelluric inversion deep learning generative normalizing flow uncertainty"
+  },
+  {
+   "id": "Q3",
+   "arxiv": "(all:\"airborne electromagnetic\" OR all:\"transient electromagnetic\" OR all:AEM OR all:TEM) AND all:inversion AND (all:\"neural network\" OR all:\"invertible\" OR all:\"variational autoencoder\" OR all:\"normalizing flow\" OR all:posterior)",
+   "openalex": "airborne transient electromagnetic inversion invertible neural network conditional variational autoencoder posterior"
+  },
+  {
+   "id": "Q4",
+   "arxiv": "(all:\"controlled-source electromagnetic\" OR all:CSEM) AND all:inversion AND (all:\"deep learning\" OR all:generative OR all:\"variational autoencoder\" OR all:diffusion)",
+   "openalex": "controlled-source electromagnetic CSEM inversion generative prior deep learning"
+  },
+  {
+   "id": "Q5",
+   "arxiv": "(all:\"induced polarization\" OR all:\"induced polarisation\" OR all:chargeability OR all:\"spectral induced\") AND (all:\"neural network\" OR all:\"variational autoencoder\" OR all:generative OR all:\"deep learning\")",
+   "openalex": "induced polarization chargeability inversion variational autoencoder deep learning"
+  },
+  {
+   "id": "Q6",
+   "arxiv": "all:\"electrical impedance tomography\" AND (all:diffusion OR all:\"score-based\" OR all:\"flow matching\" OR all:generative) AND (all:reconstruction OR all:inversion OR all:posterior)",
+   "openalex": "electrical impedance tomography diffusion model generative reconstruction posterior sampling"
+  },
+  {
+   "id": "Q7",
+   "arxiv": "(all:\"flow matching\" OR all:\"diffusion posterior sampling\" OR all:\"score-based\" OR all:\"rectified flow\") AND (all:geophysical OR all:\"full waveform inversion\" OR all:gravity OR all:magnetic OR all:geostatistical)",
+   "openalex": "flow matching diffusion posterior sampling geophysical inversion prior"
+  },
+  {
+   "id": "Q8",
+   "arxiv": "(all:\"neural operator\" OR all:DeepONet OR all:surrogate) AND (all:magnetotelluric OR all:electromagnetic OR all:resistivity) AND (all:MCMC OR all:Bayesian OR all:inversion)",
+   "openalex": "neural operator surrogate electromagnetic magnetotelluric Bayesian inversion MCMC"
+  }
+ ]
+}

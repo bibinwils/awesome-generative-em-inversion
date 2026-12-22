@@ -1,0 +1,48 @@
+# Table 4: taxonomy of methods
+#,Method (short name),Ref,Year,Generative family,Role,Data tested,Inference mode,EM tested
+1,Low-dimensional deep representation of binary channel media,[56],2017,VAE-type autoencoder,P,2D steady-state and 3D transient hydraulic tomography,MCMC in latent space,No
+2,Spatial GAN geostatistical prior,[57],2018,GAN,P,Synthetic 2D steady-state flow and 3D transient hydraulic tomography,MCMC in latent space,No
+3,Gradient-based inversion with GAN prior,[58],2019,GAN,P,Crosshole GPR traveltime,Gradient descent in latent,No
+4,VAE with controlled generator nonlinearity,[6],2021,VAE,P,Crosshole GPR traveltime (synthetic),SGD in latent with radial regulariser,No
+5,VAE for assembled prior uncertainty,[71],2022,VAE,P,"Crosshole GPR traveltime, synthetic and field",Gradient-based in latent space,No
+6,Inverse-autoregressive-flow VI with geostatistical priors,[72],2023,Inverse autoregressive flow over a GAN or VAE latent space,P (VI),"Crosshole GPR, synthetic",Variational inference,No
+7,GAN geological prior for waveform inversion,[59],2020,GAN,P,Acoustic seismic waveforms,Approximate Metropolis-adjusted Langevin sampling in latent space,No
+8,Conditional geological realisations,[61],2019,GAN,"P, S",Reservoir facies models,Conditioning to well data,No
+9,Normalizing-flow seismic tomography,[62],2022,Normalizing flow,P (VI),Seismic traveltimes,Variational inference,No
+10,Amortised VI with physics-based latent correction,[63],2023,Conditional flow,"A, H",Seismic imaging,"Amortised, then physics correction",No
+11,Diffusion-regularised FWI,[64],2023,Diffusion,P,Seismic FWI,FWI updates inside the diffusion sampling process,No
+12,DiffusionInv,[65],2025,Diffusion,P,Seismic FWI,Diffusion network fine-tuned with a data-misfit loss to approximate the posterior,No
+13,Measurement-guided diffusion,[66],2025,Diffusion,P,"Seismic inversion, interpolation","DPS, ΠGDM (MCG in noise-free interpolation tests)",No
+14,Latent rectified flow with Ginzburg–Landau guidance,[67],2026,Flow matching + 3D VAE,P,Joint gravity and magnetics,Latent FlowDPS,No (potential field)
+15,Diff-INR,[68],2024,Diffusion + implicit neural representation,P (regulariser),EIT,Score-distillation regularisation,Partial (EIT is the DC analogue)
+16,Conditional diffusion for EIT reconstruction,[69],2025,Conditional diffusion,A,"EIT, one synthetic and two real datasets",Reverse diffusion conditioned on boundary voltages,Partial
+17,Diffusion graph posterior sampling,[70],2026,Diffusion on graphs,P,Synthetic and real 2D EIT,"Diffusion posterior sampling on a mesh graph, with TV and Tikhonov terms",Partial
+18,Conditional flow matching for probabilistic FWI,[117],2026,Flow matching,A,"Seismic FWI, synthetic (OpenFWI FlatFaultB)",Conditional sampling with classifier-free guidance,No
+19,Flow-map posterior sampling,[116],2026,Flow map,P,Acoustic impedance from well logs and nonlinear seismic data,"Corrected diffusion posterior sampling, checked against analytical Gaussian cases",No
+20,Conditional diffusion data completion for EIT,[120],2026,Conditional diffusion,S,"EIT, numerical experiments (synthetic)",Completes partial measurements before a learned inverse solver,Partial
+21,VAE-constrained feature-based CSEM inversion,[107],2026,VAE,"P, H","2.5D marine CSEM, synthetic and field",Gauss–Newton updates projected onto the VAE decoder,Yes
+22,Deep VAE with stochastic adaptive sampling,[121],2025,VAE,P,"2D ERT, synthetic and field",Latent vectors perturbed and updated by misfit-driven sampling; several plausible models,Yes
+23,Normalizing-flow variational inference for EM,[123],2025,Normalizing flow,P (VI),"1D AEM, synthetic and field",Per-survey variational inference with the forward model; no training set,Yes
+24,CURIE probabilistic MT reference model,[124],2026,Normalizing flow,P (VI),"1D MT, 1,773 stations across the contiguous United States",Per-station variational inference; 500 posterior samples per station and mode,Yes
+25,Mixture-density estimation of posterior statistics,[73],2022,Mixture density network,A (statistics only),"AEM, 1D",Amortised posterior statistics,Yes
+26,Invertible network for fast Bayesian AEM inversion,[122],2023,Invertible network,A,"1D AEM, synthetic and field",Bijective data–model map with a latent variable; ensembles from latent samples,Yes
+27,Probabilistic network for large-scale TEM,[127],2025,Probabilistic network with posterior-density output,A (statistics only),"Waterborne TEM, 200 km of field data; labels from deterministic inversion","One pass gives posterior densities, a smooth model and a depth of investigation",Yes
+28,Conditional VAE for probabilistic AEM inversion,[126],2026,Conditional VAE,A,"AEM, synthetic (compared with MCMC) and Yellowstone field",Latent sampling conditioned on data and transceiver height,Yes
+29,Continental-scale invertible networks,[125],2026,Invertible network,A,"AusAEM, more than 26.6 million soundings, 11 networks",500 latent samples per sounding; depth of investigation from posterior spread,Yes
+30,Conditional diffusion for time-lapse ERT,[128],2026,Conditional diffusion,A,"Time-lapse ERT, soil-flushing scenario modelled on the Hanford 100K East site; 29 hydrogeologic parameters",Ensembles from reverse diffusion conditioned on the ERT data,Yes
+31,Complex-valued conditional VAE for spectral IP,[129],2026,Conditional VAE with physics-based decoder,A (per spectrum),"140 SIP spectra, laboratory and field",Relaxation-time distributions with 95% intervals per spectrum; no tomographic inversion,"Partial (IP spectra, no imaging)"
+32,MT-Mamba with Laplace likelihood head,[81],2026,Discriminative + heteroscedastic likelihood,A (moments only),"3D MT, synthetic; qualitative test on Mount St. Helens field data",Single pass,Yes
+33,Neuro-Physical Inverter,"[82], [113]",2026,Ensemble conditional Gaussian process + residual network,H,"MT, Gabbs Valley field",Ensemble then learned correction,Yes
+34,Physically guided unsupervised 1D MT,[80],2025,Network reparameterisation (DIP-like),H,"1D MT, Yellowstone field",Misfit-trained network,Yes
+35,Implicit neural representation for 1D MT,[115],2026,"Coordinate network, ensemble over initialisations",H,"1D MT, synthetic and field",Misfit-trained network through Wait's recursion,Yes
+36,Neural networks inside least-squares AEM inversion,[84],2022,Surrogate,"S, H",AEM,Gauss–Newton with NN forward,Yes
+37,Fast NN forward approximation for 3D MT,[83],2019,Surrogate,S,3D MT,Inversion with surrogate,Yes
+38,Machine-learning fast forward for ground TEM,[85],2021,Surrogate,S,Ground TEM,Forward replacement,Yes
+39,Continually learned neural-operator surrogate,[130],2026,Surrogate (neural operator),S,"3D AEM, a measured sounding and over two million survey soundings",MCMC with the surrogate; a validity check returns out-of-range soundings to the solver,Yes
+40,Extended Fourier DeepONet in trans-dimensional MCMC,[131],2026,Surrogate (neural operator),S,"2D MT, synthetic and COPROD2 field data",Reversible-jump MCMC with the surrogate forward,Yes
+41,CNN electromagnetic inversion,[75],2019,CNN,B,"CSEM, 2D",Direct mapping,Yes
+42,CNN for 1D frequency- and time-domain EM,[76],2021,CNN,B,"FDEM, TDEM",Direct mapping,Yes
+43,ERSInvNet,[77],2020,CNN,B,ERT,Direct mapping,Yes
+44,CNN for ERT,[79],2021,CNN,B,ERT,Direct mapping between DCT-compressed data and models; Monte Carlo error propagation,Yes
+45,1D CNN for EM induction,[78],2020,CNN,B,EMI,Direct mapping,Yes
+46,Convolutional variational encoder–decoder,[7],2022,VAE-type encoder–decoder used as a deterministic map,B,"ERT, synthetic training; West Medinipur field data with borewell checks",Single pass; point estimates,Yes

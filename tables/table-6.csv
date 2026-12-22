@@ -1,0 +1,7 @@
+# Table 6: readiness of each method for generative inversion
+Method,Published generative work found,Best-fitting role now,Main obstacle,Highest-value next study
+ERT / DC,VAE prior with misfit-driven latent sampling [121]; conditional diffusion for time-lapse ERT [128]; EIT diffusion [68]–[70],"P (latent or diffusion prior), A for monitoring",Depth-decaying sensitivity; electrode geometry varies,Diffusion-prior ERT benchmarked against Occam and VAE priors on the same 2D sections
+IP / spectral IP,No imaging inversion found; per-spectrum conditional VAE [129],P with joint resistivity–chargeability generator,Coupled parameters; scarce labelled field data,Joint generator for resistivity and chargeability with Cole–Cole outputs
+MT,"Normalizing-flow VI of 1D soundings [124]; probabilistic regression [81]; hybrids [80], [82]; surrogate MCMC [131]",H (amortise-then-refine); P in 2D,3D cost; static shift and distortion,Latent-diffusion 3D MT with surrogate-assisted guidance
+CSEM,VAE-constrained Gauss–Newton inversion [107],"P with reservoir-style priors [59], [61]",Thin resistive targets; anisotropy; bathymetry,Diffusion prior for thin resistors under DPS or ΠGDM
+TEM / AEM,"Amortised posteriors [73], [122], [125], [126], [127]; flow VI [123]; surrogates [84], [85], [130]",A per sounding; P over layered models,System-response and altitude errors; survey scale,Coverage of amortised posteriors against trans-dimensional MCMC on held-out soundings; diffusion prior over 1D layered models
