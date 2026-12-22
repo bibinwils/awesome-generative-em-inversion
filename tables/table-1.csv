@@ -1,4 +1,4 @@
-"# Table 1: positioning against existing reviews (scope as stated in each review, as far as we could read it)."
+"# Table 1: positioning against existing reviews (scope as stated in each review, as far as we could read it; – = not verified against the source, omitted)."
 Review,"Year, venue",EM methods covered,Deep generative models as inversion tools,Evaluation protocol for generative EM inversion
 Yu and Ma [2],"2021, Reviews of Geophysics",Brief,Pre-diffusion; brief,No
 Lopez-Alvis et al. [6],"2021, Computers & Geosciences",None (GPR tests),VAE and GAN priors,No
@@ -8,7 +8,7 @@ Akingboye [119],"2025, Discover Geoscience",DC resistivity and seismic refractio
 Hadid et al. [112],"2024, Expert Systems",Not a focus,"GANs, PINNs, language models; not inversion",No
 Daras et al. [100],"2024, arXiv",None,Diffusion models for general inverse problems,No EM-specific protocol
 Castillo-Reyes et al. [108],"2025, Frontiers in Earth Science","Inverse EM modelling, broad",GAN priors mentioned for the nonlinearity they add,No
-Huang et al. [111],"2025, Surveys in Geophysics","Geo-electromagnetics, broad",Generative models and uncertainty analysis listed among its topics; depth of treatment not read,Not stated in the material read
+Huang et al. [111],"2025, Surveys in Geophysics","Geo-electromagnetics, broad",–,–
 Dou et al. [5],"2026, arXiv",Seismic-centred,Not the focus,No
 Lu [1],"2026, Preprints.org",Excluded by design,Diffusion and other generative models,No
 This survey,2026,"ERT, IP, MT, CSEM, TEM/AEM","VAE, GAN, flows, diffusion and flow matching, organised by role","CIRCUIT, seven criteria, applied retrospectively to ten studies"

@@ -1,10 +1,10 @@
 # Table 8: public field datasets usable as benchmarks
 Dataset,Method,Setting,Independent constraints,Used in generative or DL work,Ref
 Mount St. Helens array,MT,"Volcanic arc, 3D","Published 3D models, seismicity",None found for this array; [81] used an earlier Mount St. Helens MT dataset for a qualitative test,[89]
-USArray transportable-array MT,MT,"Continental, long period","Regional geology, other geophysics","Normalizing-flow VI of 1D models at 1,773 stations, 1,111 of them USArray [124]",[90]
+USArray transportable-array MT,MT,"Continental, long period","Regional geology, other geophysics","Normalizing-flow VI of 1D models at 1,773 stations [124]",[90]
 Yellowstone soundings,"MT, 1D",Volcanic,Prior inversions,Physics-guided 1D DL [80],[80]
 Gabbs Valley,MT,Geothermal,Prior studies,Hybrid ensemble-network inversion [82],[82]
-Danish groundwater mapping,"AEM (SkyTEM), ground TEM",Sedimentary aquifers,Boreholes in a national database,Candidate benchmark; licence not stated on the archive page read,"[91], [92]"
+Danish groundwater mapping,"AEM (SkyTEM), ground TEM",Sedimentary aquifers,Boreholes in a national database,Candidate benchmark; access terms to be confirmed,"[91], [92]"
 AusAEM,"AEM (TEMPEST, SkyTEM)","Continental, Australia",Deterministic inversions by Geoscience Australia,Invertible-network posteriors for more than 26.6 million soundings [125],[125]
 Capricorn TEMPEST survey (2013),AEM,Western Australia,Not stated in the study's abstract,"Neural-operator surrogate MCMC, over two million soundings [130]",[130]
 COPROD2,"MT, 2D profile",Long-standing MT inversion test dataset,Earlier published inversions,Surrogate-accelerated trans-dimensional MCMC [131],[131]

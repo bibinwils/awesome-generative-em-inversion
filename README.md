@@ -19,7 +19,7 @@ The survey proposes CIRCUIT, a seven-criterion evaluation protocol for generativ
 
 | File | Caption | Rows |
 | --- | --- | --- |
-| [table-1](tables/table-1.csv) | Table 1: positioning against existing reviews (scope as stated in each review, as far as we could read it). | 12 |
+| [table-1](tables/table-1.csv) | Table 1: positioning against existing reviews (scope as stated in each review, as far as we could read it; – = not verified against the source, omitted). | 12 |
 | [table-2](tables/table-2.csv) | Table 2: method settings that a generative model must match | 5 |
 | [table-3](tables/table-3.csv) | Table 3: properties that decide the inversion role | 5 |
 | [table-4](tables/table-4.csv) | Table 4: taxonomy of methods | 46 |
@@ -77,7 +77,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [120] K. Chen, H. Yang, and C. Yi, "Data completion for electrical impedance tomography by conditional diffusion models," arXiv:2602.07813, 2026. [arXiv](https://arxiv.org/abs/2602.07813)
 - [124] S. Wu, J. Sun, D. Yang, and J. Chen, "CURIE: A continental-scale probabilistic magnetotelluric reference model of USArray data for the contiguous United States," Geophysical Journal International, ggag451, 2026 (published online 19 October 2026), doi:10.1093/gji/ggag451. [DOI](https://doi.org/10.1093/gji/ggag451)
 - [125] S. Wu, J. Sun, and J. Chen, "Continental-scale probabilistic resistivity imaging of Australia using deep learning: Implications for geology, groundwater, and critical minerals," arXiv:2609.19516, 2026. [arXiv](https://arxiv.org/abs/2609.19516)
-- [126] C. Zhou, S. Wu, J. Sun, J. Chen, and Y. Huang, "Probabilistic inversion of airborne electromagnetic data using conditional variational autoencoder: Imaging hydrothermal systems at Yellowstone," IEEE Transactions on Geoscience and Remote Sensing, vol. 64, 5908314, 2026, doi:10.1109/TGRS.2026.3681513. [DOI](https://doi.org/10.1109/TGRS.2026.3681513)
+- [126] C. Zhou, S. Wu, J. Sun, J. Chen, and Y. Huang, "Probabilistic inversion of airborne electromagnetic data using conditional variational autoencoder: Imaging hydrothermal systems at Yellowstone," IEEE Transactions on Geoscience and Remote Sensing, vol. 64, pp. 1-14, 2026, doi:10.1109/TGRS.2026.3681513. [DOI](https://doi.org/10.1109/TGRS.2026.3681513)
 - [128] J. L. Hernandez-Mejia, T. C. Johnson, G. E. Hammond, and P. Jaysaval, "Conditional diffusion models for hydrogeologic parameter estimation from electrical resistivity tomography time-lapse data," Advances in Water Resources, vol. 213, 105312, 2026, doi:10.1016/j.advwatres.2026.105312. [DOI](https://doi.org/10.1016/j.advwatres.2026.105312)
 - [129] C. L. Bérubé, S. Gagnon, L. M. A. Nagasingha, J.-L. Gagnon, E. R. Kenko, R. Ghanati, and F. Baron, "Learning relaxation time distributions from spectral induced polarization data with a complex-valued variational autoencoder," arXiv:2603.13973, 2026. [arXiv](https://arxiv.org/abs/2603.13973)
 - [130] J. Chung, A. Lockwood, and J. Caers, "Continually learning neural-operator surrogate for three-dimensional airborne electromagnetic Bayesian inversion," arXiv:2608.25932, 2026. [arXiv](https://arxiv.org/abs/2608.25932)
@@ -116,7 +116,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [72] S. Levy, E. Laloy, and N. Linde, "Variational Bayesian inference with complex geostatistical priors using inverse autoregressive flows," Computers & Geosciences, vol. 171, 105263, 2023, doi:10.1016/j.cageo.2022.105263. [DOI](https://doi.org/10.1016/j.cageo.2022.105263)
 - [109] O. Castillo-Reyes, X. Hu, B. Wang, Y. Wang, and Z. Guo, "Electromagnetic imaging and deep learning for transition to renewable energies: A technology review," Frontiers in Earth Science, vol. 11, 1159910, 2023, doi:10.3389/feart.2023.1159910. [DOI](https://doi.org/10.3389/feart.2023.1159910)
 - [110] R. Guo, T. Huang, M. Li, H. Zhang, and Y. C. Eldar, "Physics-embedded machine learning for electromagnetic data imaging: Examining three types of data-driven imaging methods," IEEE Signal Processing Magazine, vol. 40, no. 2, pp. 18-31, 2023, doi:10.1109/MSP.2022.3198805; arXiv:2207.12607. [arXiv](https://arxiv.org/abs/2207.12607) · [DOI](https://doi.org/10.1109/MSP.2022.3198805)
-- [122] S. Wu, Q. Huang, and L. Zhao, "Fast Bayesian inversion of airborne electromagnetic data based on the invertible neural network," IEEE Transactions on Geoscience and Remote Sensing, vol. 61, 5907211, 2023, doi:10.1109/TGRS.2023.3264777. [DOI](https://doi.org/10.1109/TGRS.2023.3264777)
+- [122] S. Wu, Q. Huang, and L. Zhao, "Fast Bayesian inversion of airborne electromagnetic data based on the invertible neural network," IEEE Transactions on Geoscience and Remote Sensing, vol. 61, pp. 1-11, 2023, doi:10.1109/TGRS.2023.3264777. [DOI](https://doi.org/10.1109/TGRS.2023.3264777)
 
 ### 2022
 
@@ -209,7 +209,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [28] D. P. Kingma and M. Welling, "Auto-encoding variational Bayes," in Proc. ICLR, 2014; arXiv:1312.6114. [arXiv](https://arxiv.org/abs/1312.6114)
 - [29] I. Goodfellow et al., "Generative adversarial nets," in Advances in Neural Information Processing Systems (NeurIPS), 2014.
 - [55] M. Mirza and S. Osindero, "Conditional generative adversarial nets," arXiv:1411.1784, 2014. [arXiv](https://arxiv.org/abs/1411.1784)
-- [87] G. Mariethoz and J. Caers, Multiple-Point Geostatistics: Stochastic Modeling with Training Images. Wiley-Blackwell, 2014, doi:10.1002/9781118662953. [DOI](https://doi.org/10.1002/9781118662953)
+- [87] G. Mariethoz and J. Caers, Multiple-Point Geostatistics: Stochastic Modeling with Training Images. Wiley, 2014, doi:10.1002/9781118662953. [DOI](https://doi.org/10.1002/9781118662953)
 
 ### 2013
 
@@ -220,7 +220,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [14] A. D. Chave and A. G. Jones, Eds., The Magnetotelluric Method: Theory and Practice. Cambridge University Press, 2012, doi:10.1017/CBO9781139020138. [DOI](https://doi.org/10.1017/CBO9781139020138)
 - [17] A. Kemna et al., "An overview of the spectral induced polarization method for near-surface applications," Near Surface Geophysics, vol. 10, no. 6, pp. 453-468, 2012, doi:10.3997/1873-0604.2012027. [DOI](https://doi.org/10.3997/1873-0604.2012027)
 - [20] A. Ray and K. Key, "Bayesian inversion of marine CSEM data with a trans-dimensional self parametrizing algorithm," Geophysical Journal International, vol. 191, no. 3, pp. 1135-1151, 2012, doi:10.1111/j.1365-246X.2012.05677.x. [DOI](https://doi.org/10.1111/j.1365-246X.2012.05677.x)
-- [99] E. Laloy and J. A. Vrugt, "High-dimensional posterior exploration of hydrologic models using multiple-try DREAM(ZS) and high-performance computing," Water Resources Research, vol. 48, no. 1, W01526, 2012, doi:10.1029/2011WR010608. [DOI](https://doi.org/10.1029/2011WR010608)
+- [99] E. Laloy and J. A. Vrugt, "High-dimensional posterior exploration of hydrologic models using multiple-try DREAM(ZS) and high-performance computing," Water Resources Research, vol. 48, no. 1, 2012, doi:10.1029/2011WR010608. [DOI](https://doi.org/10.1029/2011WR010608)
 
 ### 2011
 
@@ -257,7 +257,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ### 2002
 
-- [12] M. Sambridge and K. Mosegaard, "Monte Carlo methods in geophysical inverse problems," Reviews of Geophysics, vol. 40, no. 3, 1009, 2002, doi:10.1029/2000RG000089. [DOI](https://doi.org/10.1029/2000RG000089)
+- [12] M. Sambridge and K. Mosegaard, "Monte Carlo methods in geophysical inverse problems," Reviews of Geophysics, vol. 40, no. 3, 2002, doi:10.1029/2000RG000089. [DOI](https://doi.org/10.1029/2000RG000089)
 - [86] S. Strebelle, "Conditional simulation of complex geological structures using multiple-point statistics," Mathematical Geology, vol. 34, no. 1, pp. 1-21, 2002, doi:10.1023/A:1014009426274. [DOI](https://doi.org/10.1023/A:1014009426274)
 
 ### 1994
