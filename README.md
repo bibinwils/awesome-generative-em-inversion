@@ -4,7 +4,7 @@ Companion repository for the survey *Deep Generative Models for Electrical and E
 
 ## Contents
 
-- [Paper list](#paper-list): all 132 works cited in the survey, newest first, with arXiv and DOI links.
+- [Paper list](#paper-list): all 133 works cited in the survey, newest first, with arXiv and DOI links.
 - `references.csv`: the same references with year, type (peer-reviewed, arXiv-only, other), arXiv ID and DOI.
 - `references.bib`: the same references as BibTeX (`@misc` entries; check fields before reuse).
 - `tables/`: every table in the paper as CSV, with its caption in the first row. Numbers in the tables are as reported by the original authors, not re-run.
@@ -57,10 +57,6 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ## Paper list
 
-### 2027
-
-- [124] S. Wu, J. Sun, D. Yang, and J. Chen, "CURIE: A continental-scale probabilistic magnetotelluric reference model of USArray data for the contiguous United States," Geophysical Journal International, vol. 248, no. 1, ggag451, 2027 (online October 2026), doi:10.1093/gji/ggag451. [DOI](https://doi.org/10.1093/gji/ggag451)
-
 ### 2026
 
 - [1] R. Lu, "Generative AI and diffusion models in geophysics: A survey," Preprints.org, manuscript 202606.2101, June 2026, doi:10.20944/preprints202606.2101.v1 (not peer reviewed). [DOI](https://doi.org/10.20944/preprints202606.2101.v1)
@@ -79,6 +75,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [117] B. Paulwitz and S. Buske, "Probabilistic inversion with flow matching," arXiv:2606.31288, 2026. [arXiv](https://arxiv.org/abs/2606.31288)
 - [118] A. Siahkoohi and D. Sabeddu, "On the role of memorization in learned priors for geophysical inverse problems," arXiv:2603.19629, 2026. [arXiv](https://arxiv.org/abs/2603.19629)
 - [120] K. Chen, H. Yang, and C. Yi, "Data completion for electrical impedance tomography by conditional diffusion models," arXiv:2602.07813, 2026. [arXiv](https://arxiv.org/abs/2602.07813)
+- [124] S. Wu, J. Sun, D. Yang, and J. Chen, "CURIE: A continental-scale probabilistic magnetotelluric reference model of USArray data for the contiguous United States," Geophysical Journal International, ggag451, 2026 (published online 19 October 2026), doi:10.1093/gji/ggag451. [DOI](https://doi.org/10.1093/gji/ggag451)
 - [125] S. Wu, J. Sun, and J. Chen, "Continental-scale probabilistic resistivity imaging of Australia using deep learning: Implications for geology, groundwater, and critical minerals," arXiv:2609.19516, 2026. [arXiv](https://arxiv.org/abs/2609.19516)
 - [126] C. Zhou, S. Wu, J. Sun, J. Chen, and Y. Huang, "Probabilistic inversion of airborne electromagnetic data using conditional variational autoencoder: Imaging hydrothermal systems at Yellowstone," IEEE Transactions on Geoscience and Remote Sensing, vol. 64, 5908314, 2026, doi:10.1109/TGRS.2026.3681513. [DOI](https://doi.org/10.1109/TGRS.2026.3681513)
 - [128] J. L. Hernandez-Mejia, T. C. Johnson, G. E. Hammond, and P. Jaysaval, "Conditional diffusion models for hydrogeologic parameter estimation from electrical resistivity tomography time-lapse data," Advances in Water Resources, vol. 213, 105312, 2026, doi:10.1016/j.advwatres.2026.105312. [DOI](https://doi.org/10.1016/j.advwatres.2026.105312)
@@ -105,6 +102,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [68] B. Tong, J. Wang, and D. Liu, "Diff-INR: Generative regularization for electrical impedance tomography," arXiv:2409.04494, 2024. [arXiv](https://arxiv.org/abs/2409.04494)
 - [100] G. Daras, H. Chung, C.-H. Lai, Y. Mitsufuji, J. C. Ye, P. Milanfar, A. G. Dimakis, and M. Delbracio, "A survey on diffusion models for inverse problems," arXiv:2410.00083, 2024. [arXiv](https://arxiv.org/abs/2410.00083)
 - [112] A. Hadid, T. Chakraborty, and D. Busby, "When geoscience meets generative AI and large language models: Foundations, trends, and future challenges," Expert Systems, vol. 41, no. 10, e13654, 2024, doi:10.1111/exsy.13654; arXiv:2402.03349. [arXiv](https://arxiv.org/abs/2402.03349) · [DOI](https://doi.org/10.1111/exsy.13654)
+- [133] H. Zhou, R. Guo, M. Li, F. Yang, S. Xu, and A. Abubakar, "Feature-based magnetotelluric inversion by variational autoencoder using a subdomain encoding scheme," Geophysics, vol. 89, no. 1, pp. WA67-WA83, 2024, doi:10.1190/geo2022-0774.1. [DOI](https://doi.org/10.1190/geo2022-0774.1)
 
 ### 2023
 
