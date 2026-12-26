@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository or the survey, please cite the preprint below."
+title: "Companion repository: Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion"
+type: dataset
+authors:
+  - family-names: Wilson
+    given-names: Bibin
+    orcid: "https://orcid.org/0000-0002-1444-6316"
+repository-code: "https://github.com/bibinwils/awesome-generative-em-inversion"
+preferred-citation:
+  type: article
+  title: "Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion: A Survey and Evaluation Protocol"
+  authors:
+    - family-names: Wilson
+      given-names: Bibin
+      orcid: "https://orcid.org/0000-0002-1444-6316"
+  year: 2026
+  journal: EarthArXiv
+  doi: 10.31223/X5R834
+  url: "https://doi.org/10.31223/X5R834"
+  notes: "Preprint, version 1, not peer reviewed"
