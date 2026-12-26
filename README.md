@@ -60,6 +60,10 @@ If you use the survey, the tables or CIRCUIT, please cite the preprint:
 }
 ```
 
+## Licence
+
+Tables, figures and text are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the same licence as the preprint. Code in `search/` is under the MIT License. See [`LICENSE.md`](LICENSE.md).
+
 ## Paper list
 
 ### 2026
