@@ -1,6 +1,6 @@
 # Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion: A Survey and Evaluation Protocol
 
-Companion repository for the survey *Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion: A Survey and Evaluation Protocol* by Dr Bibin Wilson (2026). It holds the paper list, every table of the survey in machine-readable form, the figures and the search queries.
+Companion repository for the survey *Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion: A Survey and Evaluation Protocol* by Dr Bibin Wilson (2026), available as a preprint on EarthArXiv (version 1, not peer reviewed): [doi.org/10.31223/X5R834](https://doi.org/10.31223/X5R834). It holds the paper list, every table of the survey in machine-readable form, the figures and the search queries.
 
 ## Contents
 
@@ -46,12 +46,17 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ## Citation
 
-```
+If you use the survey, the tables or CIRCUIT, please cite the preprint:
+
+```bibtex
 @misc{wilson2026generativeem,
-  title  = {{Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion: A Survey and Evaluation Protocol}},
-  author = {Bibin Wilson},
-  year   = {2026},
-  url    = {https://github.com/bibinwils/awesome-generative-em-inversion}
+  title     = {{Deep Generative Models for Electrical and Electromagnetic Geophysical Inversion: A Survey and Evaluation Protocol}},
+  author    = {Wilson, Bibin},
+  year      = {2026},
+  publisher = {EarthArXiv},
+  doi       = {10.31223/X5R834},
+  url       = {https://doi.org/10.31223/X5R834},
+  note      = {Preprint, version 1}
 }
 ```
 
